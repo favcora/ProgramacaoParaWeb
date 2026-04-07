@@ -1,0 +1,107 @@
+
+body {
+  font-family: Arial;
+  background: #f0f2f5;
+  margin: 0;
+}
+
+header {
+  background: #1f2d3d;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  background: #2c3e50;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+main {
+  width: 80%;
+  margin: auto;
+}
+
+.hero {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.hero button {
+  background: #2d6cdf;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.cards {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.card-container {
+  display: flex;
+  gap: 10px;
+}
+
+.card {
+  background: #e9ecef;
+  padding: 15px;
+  flex: 1;
+  border-radius: 5px;
+}
+
+.tabela {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.contato {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #2d6cdf;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
